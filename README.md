@@ -1,9 +1,7 @@
 ## Olá! Eu sou o Pedro Vidal 👋
 
-Here are some ideas to get you started:
-
 - 🔭 Cursando Ciências de Dados 💪
-- 🌱 I’m currently learning ...
+- 👀 Buscando estágio na área de dados
 - 📫 Contate-me no email: pedro.vidal.silva@hotmail.com
 - 😄 Pronouns: Ele/Dele
 
